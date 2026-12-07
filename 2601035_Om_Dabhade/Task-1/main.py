@@ -12,3 +12,5 @@ def home():
         "message": "Everything is fine",
         "status": "Running successfully"
     }
+
+
